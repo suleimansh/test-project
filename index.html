@@ -9,6 +9,21 @@
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf9f6;
+    --ink: #111;
+    --text: #444;
+    --muted: #6b6b6b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121212;
+      --ink: #f2f0eb;
+      --text: #b5b3ae;
+      --muted: #8a8884;
+    }
+  }
   html, body {
     height: 100%;
     margin: 0;
@@ -19,8 +34,8 @@
     justify-content: center;
     box-sizing: border-box;
     padding: 3rem clamp(1.5rem, 8vw, 8rem);
-    background: #faf9f6;
-    color: #111;
+    background: var(--bg);
+    color: var(--ink);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji";
   }
   .label {
@@ -32,18 +47,18 @@
     font-weight: 600;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: #6b6b6b;
+    color: var(--muted);
   }
   .label::before {
     content: "";
     flex: 1;
     max-width: 24rem;
     height: 1px;
-    background: #111;
+    background: var(--ink);
   }
   h1 {
     margin: 0;
-    color: #111;
+    color: var(--ink);
     font-size: clamp(3.5rem, 12vw, 9rem);
     font-weight: 800;
     line-height: 0.9;
@@ -53,12 +68,12 @@
     width: 4rem;
     margin: 2.5rem 0 1.5rem;
     border: 0;
-    border-top: 2px solid #111;
+    border-top: 2px solid var(--ink);
   }
   p {
     margin: 0 0 0.4rem;
     max-width: 32rem;
-    color: #444;
+    color: var(--text);
     font-size: 1.125rem;
     line-height: 1.6;
   }
