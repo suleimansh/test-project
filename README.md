@@ -1,11 +1,11 @@
 # Hello
 
 A single static page. No build step, no dependencies. It shows a centered
-heading, "Hello World 🌍", with four short grey lines stacked under it ("Last
+heading, "Hello World 🌍", with five short grey lines stacked under it ("Last
 updated: December 2026", "A test page.", "Thanks for stopping by!", "Hope you
-have a lovely day!"), on a dark
-slate background (`#0f172a`). On narrow screens (480px and below) the heading
-shrinks from `3rem` to `2rem`. The favicon is a white "H" on a rounded square in
+have a lovely day!", "Tested on Dec 10."), on a dark slate background
+(`#0f172a`). On narrow screens (480px and below) the heading shrinks from `3rem`
+to `2rem`. The favicon is a white "H" on a rounded square in
 the same dark colour as the page.
 
 Live at **https://suleimansh.github.io/test-project/**
