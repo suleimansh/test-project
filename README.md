@@ -4,7 +4,8 @@ A single static page. No build step, no dependencies. It shows a centered
 heading, "Hello World 🌍", with four short grey lines stacked under it ("Last
 updated: December 2026", "A test page.", "Thanks for stopping by!", "Hope you
 have a lovely day!"), on a dark
-slate background (`#0f172a`). On narrow screens (480px and below) the heading
+slate background (`#0f172a`). A small footer at the bottom of the page reads
+"Made with OpenAgent". On narrow screens (480px and below) the heading
 shrinks from `3rem` to `2rem`. The favicon is a white "H" on a rounded square in
 the same dark colour as the page.
 
@@ -26,11 +27,12 @@ Only the first three are published. Everything else stays in the repository.
 
 All content and styling live in `index.html`; there is no separate stylesheet
 or script to keep in step, and no inline `style` attributes. Change the `<h1>` for
-the heading and the `<p>` elements under it for the lines below, then reload the
+the heading, the `<p>` elements under it for the lines below, and the `<footer>`
+for the line at the bottom, then reload the
 page to check it. The first `<p>` is the "Last updated" date; change it whenever
 you change the page. All styling is in the `<style>` block in `<head>`: the page
-colours (background `#0f172a`, heading `#f8fafc`, paragraphs `#94a3b8`), the
-centered column layout, and the phone breakpoint that shrinks the heading. If
+colours (background `#0f172a`, heading `#f8fafc`, paragraphs `#94a3b8`, footer
+`#64748b`), the centered column layout with the footer pinned to the bottom, and the phone breakpoint that shrinks the heading. If
 you change the background, change the favicon's fill in `favicon.svg` (and
 regenerate `favicon.ico`) so they keep matching.
 

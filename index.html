@@ -20,13 +20,21 @@
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   }
   h1 {
-    margin: 0 0 1rem;
+    /* Auto top margin pairs with the footer's: content stays centred in the
+       space above the footer, and the footer sits at the bottom. */
+    margin: auto 0 1rem;
     color: #f8fafc;
     font-size: 3rem;
     font-weight: 600;
   }
   p {
     color: #94a3b8;
+  }
+  footer {
+    margin-top: auto;
+    padding: 1rem;
+    color: #64748b;
+    font-size: 0.875rem;
   }
   @media (max-width: 480px) {
     h1 {
@@ -41,5 +49,6 @@
 <p>A test page.</p>
 <p>Thanks for stopping by!</p>
 <p>Hope you have a lovely day!</p>
+<footer>Made with OpenAgent</footer>
 </body>
 </html>
